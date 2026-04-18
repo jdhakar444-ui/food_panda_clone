@@ -1,0 +1,14 @@
+.weblogo{
+    width: 60px;
+}
+.navbar{
+    background:#00000082 !important;
+}
+.navbar ul li{
+    padding: 0 10px;
+}
+.navbar ul li a{
+    text-transform: uppercase;
+    color: white;
+    font-weight: 600;
+}
